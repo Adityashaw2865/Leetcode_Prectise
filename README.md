@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3945-digit-frequency-score](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3945-digit-frequency-score) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Binary Search
 |  |
 | ------- |
@@ -443,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3904-smallest-stable-index-ii) |
 | [3925-concatenate-array-with-reverse](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3925-concatenate-array-with-reverse) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Two Pointers
 |  |
 | ------- |
