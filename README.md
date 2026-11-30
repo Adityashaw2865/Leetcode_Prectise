@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0168-excel-sheet-column-title) |
+| [0224-basic-calculator](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0383-ransom-note) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0268-missing-number) |
 | [0343-integer-break](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0343-integer-break) |
@@ -557,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0496-next-greater-element-i) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -779,6 +782,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3483-unique-3-digit-even-numbers) |
