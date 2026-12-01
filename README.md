@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0268-missing-number) |
 | [0343-integer-break](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0343-integer-break) |
 | [0371-sum-of-two-integers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0371-sum-of-two-integers) |
@@ -659,6 +661,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
 | [0343-integer-break](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0509-fibonacci-number) |
@@ -770,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2974-minimum-number-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2974-minimum-number-game) |
