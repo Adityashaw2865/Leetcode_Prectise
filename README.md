@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2288-apply-discount-to-prices](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2288-apply-discount-to-prices) |
+| [2315-count-asterisks](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2315-count-asterisks) |
 | [2390-removing-stars-from-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2418-sort-the-people) |
