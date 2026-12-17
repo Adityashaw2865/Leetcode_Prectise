@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0343-integer-break) |
 | [0371-sum-of-two-integers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0371-sum-of-two-integers) |
 | [0441-arranging-coins](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0441-arranging-coins) |
@@ -1081,6 +1082,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2396-strictly-palindromic-number) |
 ## Floyd's Cycle Finding Algorithm
