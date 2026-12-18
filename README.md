@@ -354,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0289-game-of-life) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0334-increasing-triplet-subsequence](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0334-increasing-triplet-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -741,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0264-ugly-number-ii) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0343-integer-break](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0509-fibonacci-number) |
