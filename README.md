@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2288-apply-discount-to-prices](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2288-apply-discount-to-prices) |
 | [2315-count-asterisks](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2315-count-asterisks) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2206-divide-array-into-equal-pairs) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2295-replace-elements-in-an-array) |
