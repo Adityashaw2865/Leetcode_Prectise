@@ -1001,6 +1001,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0938-range-sum-of-bst](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0938-range-sum-of-bst) |
@@ -1020,6 +1021,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0672-bulb-switcher-ii) |
@@ -1037,6 +1039,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0404-sum-of-left-leaves) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0672-bulb-switcher-ii) |
 | [0765-couples-holding-hands](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0765-couples-holding-hands) |
@@ -1055,6 +1058,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0543-diameter-of-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
