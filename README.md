@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0877-stone-game) |
+| [0908-smallest-range-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1025-divisor-game) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1266-minimum-time-visiting-all-points) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0905-sort-array-by-parity) |
+| [0908-smallest-range-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0908-smallest-range-i) |
 | [0922-sort-array-by-parity-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0930-binary-subarrays-with-sum) |
 | [0946-validate-stack-sequences](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0946-validate-stack-sequences) |
