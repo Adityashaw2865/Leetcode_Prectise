@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1995-count-special-quadruplets](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1995-count-special-quadruplets) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2206-divide-array-into-equal-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2295-replace-elements-in-an-array) |
 | [2364-count-number-of-bad-pairs](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2364-count-number-of-bad-pairs) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2367-number-of-arithmetic-triplets) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2185-counting-words-with-a-given-prefix](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2262-total-appeal-of-a-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2288-apply-discount-to-prices](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2288-apply-discount-to-prices) |
 | [2315-count-asterisks](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2315-count-asterisks) |
@@ -793,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2262-total-appeal-of-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2262-total-appeal-of-a-string) |
 | [2310-sum-of-numbers-with-units-digit-k](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2310-sum-of-numbers-with-units-digit-k) |
 | [3693-climbing-stairs-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
