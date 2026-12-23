@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3978-unique-middle-element](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3978-unique-middle-element) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Math
 |  |
@@ -554,6 +555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3904-smallest-stable-index-ii) |
 | [3925-concatenate-array-with-reverse](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3925-concatenate-array-with-reverse) |
+| [3978-unique-middle-element](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3978-unique-middle-element) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3996-even-number-of-knight-moves](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3996-even-number-of-knight-moves) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/4065-rearrange-array-by-removing-distinct-values) |
