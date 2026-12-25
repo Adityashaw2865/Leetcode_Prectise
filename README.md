@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1357-apply-discount-every-n-orders](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1375-number-of-times-binary-string-is-prefix-aligned](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1375-number-of-times-binary-string-is-prefix-aligned) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1389-create-target-array-in-the-given-order) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
