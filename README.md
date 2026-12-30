@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0168-excel-sheet-column-title) |
@@ -805,6 +806,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0062-unique-paths) |
 | [0115-distinct-subsequences](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -1261,6 +1263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0062-unique-paths) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2221-find-triangular-sum-of-an-array) |
