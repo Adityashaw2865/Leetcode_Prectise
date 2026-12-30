@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1436-destination-city](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1436-destination-city) |
 | [1446-consecutive-characters](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1446-consecutive-characters) |
+| [1447-simplified-fractions](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1447-simplified-fractions) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1528-shuffle-string](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1528-shuffle-string) |
 | [1598-crawler-log-folder](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1598-crawler-log-folder) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1447-simplified-fractions](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1447-simplified-fractions) |
 | [1486-xor-operation-in-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1512-number-of-good-pairs) |
@@ -988,6 +990,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1447-simplified-fractions) |
 | [1492-the-kth-factor-of-n](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -1286,11 +1289,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1447-simplified-fractions](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1447-simplified-fractions) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/2427-number-of-common-factors) |
 ## Binary Search Tree
