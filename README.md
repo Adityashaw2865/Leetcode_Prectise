@@ -1219,6 +1219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0765-couples-holding-hands](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/0765-couples-holding-hands) |
+| [1791-find-center-of-star-graph](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Adityashaw2865/Leetcode_Prectise/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Brainteaser
 |  |
